@@ -8,7 +8,7 @@ In Morocco, citizens still rely heavily on paper-based procedures when requestin
 ## Goal
 Modernizing municipal document management is therefore both a social and strategic necessity. From a citizen perspective, digitalizing the process would reduce travel costs and delays, while improving transparency and traceability of decisions. At a national level, such modernization aligns with the Maroc Digital 2025 strategy, which promotes e-government services, interoperability, and data-driven decision making in public administration. A tamper-resistant, auditable, and privacy-aware document system is a concrete step toward these goals.
 
-##Tech stack
+## Tech stack
 - Ethereum
 - Solidity
 - Hardhat
